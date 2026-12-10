@@ -4,6 +4,8 @@
 ![Python 3.14](https://img.shields.io/badge/python-3.14-blue)
 ![YOLO11](https://img.shields.io/badge/model-YOLO11%20pose%20%2B%20detect-purple)
 
+**Built with:** Python · YOLO11 (Ultralytics) · OpenCV · pandas · matplotlib · Streamlit + Altair · `unittest` (46 tests) · GitHub Actions CI
+
 A webcam app that watches how you sit while you work and nudges you when you:
 
 - **slouch** (your head sinks towards your shoulders)
@@ -139,6 +141,10 @@ or point for exact numbers, and open the day-by-day table.
 streamlit run dashboard.py
 ```
 
+![Streamlit dashboard on the demo week](docs/images/dashboard.png)
+
+*The screenshot is the made-up demo week, not real data.*
+
 It has no analysis code of its own: every number comes from the functions in
 `report.py`, so the terminal report and the dashboard can never disagree.
 Switch **Data** to *Demo week* to try it before you have logs of your own.
@@ -152,7 +158,7 @@ made-up keypoints, a fake clock and hand-made logs, so no camera is needed:
 python -m unittest discover -s tests -t .
 ```
 
-The same tests run on GitHub on every push (the badge at the top). They need
+There are 46 tests. The same tests run on GitHub on every push (the badge at the top). They need
 only pandas and matplotlib, not PyTorch: keeping the AI in `detector.py` and
 everything else as plain logic is what makes that possible.
 
