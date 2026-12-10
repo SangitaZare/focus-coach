@@ -200,3 +200,7 @@ Knowing where it fails matters as much as knowing where it works.
 - [x] Tests run automatically on GitHub (CI)
 - [ ] Demo GIF of the live app
 - [ ] Accuracy check: record labelled sessions and measure how often each state is detected correctly
+
+## License
+
+GNU AGPL-3.0, see [LICENSE](LICENSE). Focus Coach uses the [Ultralytics](https://github.com/ultralytics/ultralytics) YOLO library, which is also AGPL-3.0, so this project uses the same license.
